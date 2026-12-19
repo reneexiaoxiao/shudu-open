@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "舒读 Open",
+  "version": "1.0.0",
+  "description": "把当前页变成双语读本，留下原句、表达和追问，在阅读台慢慢复习。",
+  "minimum_chrome_version": "120",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_permissions": ["nativeMessaging"],
+  "action": { "default_title": "舒读 Open", "default_popup": "popup.html" },
+  "options_page": "reader.html#desk",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; frame-src 'none'; form-action 'none'; img-src 'self' data:"
+  }
+}
